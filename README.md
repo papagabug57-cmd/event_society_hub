@@ -1,5 +1,8 @@
 # event_society_hub
 
+Name: Abdul Rehman, Rafay Sultan, Ahsan Rasheed
+Semester: 8th
+
 A new Flutter project.
 
 ## Getting Started
